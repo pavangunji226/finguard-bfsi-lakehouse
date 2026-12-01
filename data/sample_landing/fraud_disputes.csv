@@ -1,0 +1,121 @@
+dispute_id,txn_id,account_id,customer_id,dispute_reason_text,resolution_status,filed_ts
+DSP-0001,TXN-001431,ACC-00062,CUST-0044,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:50:00
+DSP-0002,TXN-001132,ACC-00466,CUST-0308,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T15:33:00
+DSP-0003,TXN-002706,ACC-00304,CUST-0202,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T15:16:00
+DSP-0004,TXN-002647,ACC-00583,CUST-0390,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:11:00
+DSP-0005,TXN-002034,ACC-00701,CUST-0468,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T15:47:00
+DSP-0006,TXN-001292,ACC-00185,CUST-0126,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T14:17:00
+DSP-0007,TXN-000402,ACC-00059,CUST-0042,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T15:49:00
+DSP-0008,TXN-001642,ACC-00322,CUST-0214,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T15:18:00
+DSP-0009,TXN-002229,ACC-00656,CUST-0438,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T12:33:00
+DSP-0010,TXN-001373,ACC-00056,CUST-0040,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T16:02:00
+DSP-0011,TXN-002709,ACC-00361,CUST-0239,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T16:43:00
+DSP-0012,TXN-001560,ACC-00405,CUST-0268,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T13:59:00
+DSP-0013,TXN-001951,ACC-00337,CUST-0224,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T13:59:00
+DSP-0014,TXN-000896,ACC-00742,CUST-0499,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T13:04:00
+DSP-0015,TXN-002588,ACC-00601,CUST-0402,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T12:48:00
+DSP-0016,TXN-002778,ACC-00397,CUST-0263,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T12:34:00
+DSP-0017,TXN-001313,ACC-00664,CUST-0443,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T16:09:00
+DSP-0018,TXN-000638,ACC-00429,CUST-0283,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T16:22:00
+DSP-0019,TXN-000995,ACC-00088,CUST-0061,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T15:51:00
+DSP-0020,TXN-000608,ACC-00107,CUST-0074,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T14:50:00
+DSP-0021,TXN-002240,ACC-00542,CUST-0364,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T15:56:00
+DSP-0022,TXN-001530,ACC-00390,CUST-0258,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T16:36:00
+DSP-0023,TXN-001555,ACC-00596,CUST-0398,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T12:15:00
+DSP-0024,TXN-001459,ACC-00554,CUST-0371,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T14:06:00
+DSP-0025,TXN-002307,ACC-00672,CUST-0449,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T15:16:00
+DSP-0026,TXN-000075,ACC-00194,CUST-0132,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T13:28:00
+DSP-0027,TXN-002815,ACC-00228,CUST-0152,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T16:32:00
+DSP-0028,TXN-002431,ACC-00633,CUST-0424,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T13:42:00
+DSP-0029,TXN-001437,ACC-00515,CUST-0344,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T16:11:00
+DSP-0030,TXN-002026,ACC-00368,CUST-0243,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:25:00
+DSP-0031,TXN-002496,ACC-00341,CUST-0226,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T16:29:00
+DSP-0032,TXN-001260,ACC-00291,CUST-0193,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T15:29:00
+DSP-0033,TXN-001511,ACC-00052,CUST-0037,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T12:55:00
+DSP-0034,TXN-002091,ACC-00399,CUST-0264,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T13:50:00
+DSP-0035,TXN-000412,ACC-00347,CUST-0230,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T14:25:00
+DSP-0036,TXN-002731,ACC-00062,CUST-0044,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T13:31:00
+DSP-0037,TXN-001707,ACC-00471,CUST-0311,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T13:05:00
+DSP-0038,TXN-001680,ACC-00192,CUST-0131,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T16:20:00
+DSP-0039,TXN-000185,ACC-00202,CUST-0137,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T17:00:00
+DSP-0040,TXN-000654,ACC-00029,CUST-0021,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T14:46:00
+DSP-0041,TXN-002215,ACC-00139,CUST-0094,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T16:01:00
+DSP-0042,TXN-001100,ACC-00742,CUST-0499,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T15:23:00
+DSP-0043,TXN-002623,ACC-00354,CUST-0235,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T13:42:00
+DSP-0044,TXN-002674,ACC-00138,CUST-0094,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T14:33:00
+DSP-0045,TXN-000494,ACC-00581,CUST-0389,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T13:06:00
+DSP-0046,TXN-000812,ACC-00707,CUST-0472,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T12:59:00
+DSP-0047,TXN-001714,ACC-00087,CUST-0060,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T15:05:00
+DSP-0048,TXN-000705,ACC-00685,CUST-0458,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T15:25:00
+DSP-0049,TXN-000998,ACC-00637,CUST-0427,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T16:31:00
+DSP-0050,TXN-000894,ACC-00231,CUST-0154,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T13:23:00
+DSP-0051,TXN-002737,ACC-00215,CUST-0144,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T16:52:00
+DSP-0052,TXN-002665,ACC-00634,CUST-0425,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T13:01:00
+DSP-0053,TXN-001262,ACC-00400,CUST-0265,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:00:00
+DSP-0054,TXN-001851,ACC-00327,CUST-0217,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T16:32:00
+DSP-0055,TXN-000008,ACC-00014,CUST-0010,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T16:44:00
+DSP-0056,TXN-001257,ACC-00150,CUST-0101,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T12:51:00
+DSP-0057,TXN-000077,ACC-00505,CUST-0337,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T13:18:00
+DSP-0058,TXN-001940,ACC-00215,CUST-0144,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T12:48:00
+DSP-0059,TXN-000428,ACC-00432,CUST-0285,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T13:51:00
+DSP-0060,TXN-001054,ACC-00650,CUST-0435,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T14:26:00
+DSP-0061,TXN-001672,ACC-00371,CUST-0246,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T13:06:00
+DSP-0062,TXN-002476,ACC-00548,CUST-0367,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T13:36:00
+DSP-0063,TXN-001854,ACC-00044,CUST-0031,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T13:56:00
+DSP-0064,TXN-002646,ACC-00529,CUST-0355,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T13:50:00
+DSP-0065,TXN-002991,ACC-00283,CUST-0188,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T15:32:00
+DSP-0066,TXN-000405,ACC-00276,CUST-0184,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T16:17:00
+DSP-0067,TXN-001066,ACC-00001,CUST-0001,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T15:45:00
+DSP-0068,TXN-002055,ACC-00637,CUST-0427,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T13:05:00
+DSP-0069,TXN-002796,ACC-00491,CUST-0326,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:11:00
+DSP-0070,TXN-002464,ACC-00391,CUST-0259,Unrecognized online gambling MCC charge; account temporarily frozen.,PENDING,2026-12-01T13:23:00
+DSP-0071,TXN-002039,ACC-00596,CUST-0398,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T15:21:00
+DSP-0072,TXN-002894,ACC-00033,CUST-0024,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T15:45:00
+DSP-0073,TXN-001029,ACC-00507,CUST-0338,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T15:43:00
+DSP-0074,TXN-001217,ACC-00049,CUST-0034,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T16:25:00
+DSP-0075,TXN-000523,ACC-00507,CUST-0338,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T14:34:00
+DSP-0076,TXN-002322,ACC-00505,CUST-0337,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T16:38:00
+DSP-0077,TXN-001458,ACC-00564,CUST-0378,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T15:32:00
+DSP-0078,TXN-002980,ACC-00630,CUST-0422,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T12:35:00
+DSP-0079,TXN-001335,ACC-00060,CUST-0043,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T16:26:00
+DSP-0080,TXN-002388,ACC-00066,CUST-0047,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T12:32:00
+DSP-0081,TXN-001419,ACC-00352,CUST-0233,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T15:28:00
+DSP-0082,TXN-000174,ACC-00380,CUST-0252,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T15:35:00
+DSP-0083,TXN-002161,ACC-00106,CUST-0073,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T16:09:00
+DSP-0084,TXN-002975,ACC-00421,CUST-0277,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T12:52:00
+DSP-0085,TXN-000908,ACC-00314,CUST-0209,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T14:55:00
+DSP-0086,TXN-002082,ACC-00455,CUST-0301,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T15:28:00
+DSP-0087,TXN-001185,ACC-00606,CUST-0407,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T16:59:00
+DSP-0088,TXN-002981,ACC-00718,CUST-0480,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T14:07:00
+DSP-0089,TXN-000155,ACC-00448,CUST-0296,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T15:02:00
+DSP-0090,TXN-000516,ACC-00742,CUST-0499,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T12:37:00
+DSP-0091,TXN-001926,ACC-00730,CUST-0489,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T15:21:00
+DSP-0092,TXN-000108,ACC-00120,CUST-0081,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T13:01:00
+DSP-0093,TXN-000802,ACC-00731,CUST-0490,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T16:48:00
+DSP-0094,TXN-002540,ACC-00260,CUST-0173,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T16:07:00
+DSP-0095,TXN-001621,ACC-00032,CUST-0023,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T14:31:00
+DSP-0096,TXN-000424,ACC-00670,CUST-0448,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T15:00:00
+DSP-0097,TXN-000083,ACC-00583,CUST-0390,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T14:17:00
+DSP-0098,TXN-000327,ACC-00438,CUST-0289,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T15:04:00
+DSP-0099,TXN-001920,ACC-00231,CUST-0154,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T12:11:00
+DSP-0100,TXN-001453,ACC-00568,CUST-0380,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T13:07:00
+DSP-0101,TXN-002572,ACC-00455,CUST-0301,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T16:51:00
+DSP-0102,TXN-002830,ACC-00069,CUST-0049,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T16:03:00
+DSP-0103,TXN-000131,ACC-00533,CUST-0358,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T16:33:00
+DSP-0104,TXN-002753,ACC-00721,CUST-0482,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T14:08:00
+DSP-0105,TXN-000165,ACC-00062,CUST-0044,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T16:49:00
+DSP-0106,TXN-000441,ACC-00496,CUST-0330,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T13:48:00
+DSP-0107,TXN-001828,ACC-00470,CUST-0311,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T12:52:00
+DSP-0108,TXN-000148,ACC-00517,CUST-0345,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T15:15:00
+DSP-0109,TXN-001599,ACC-00108,CUST-0074,Unrecognized online gambling MCC charge; account temporarily frozen.,CONFIRMED_FRAUD,2026-12-01T14:57:00
+DSP-0110,TXN-002392,ACC-00497,CUST-0331,Cardholder reports unauthorized international POS swipe while card was in possession.,PENDING,2026-12-01T14:49:00
+DSP-0111,TXN-002698,ACC-00498,CUST-0332,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T15:23:00
+DSP-0112,TXN-001129,ACC-00649,CUST-0434,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:01:00
+DSP-0113,TXN-002399,ACC-00018,CUST-0013,Customer claims phishing link compromised OTP; requesting immediate chargeback.,CONFIRMED_FRAUD,2026-12-01T12:23:00
+DSP-0114,TXN-000140,ACC-00271,CUST-0180,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T14:45:00
+DSP-0115,TXN-002038,ACC-00285,CUST-0190,Cardholder reports unauthorized international POS swipe while card was in possession.,CONFIRMED_FRAUD,2026-12-01T13:27:00
+DSP-0116,TXN-002267,ACC-00011,CUST-0007,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T14:15:00
+DSP-0117,TXN-001804,ACC-00198,CUST-0135,Duplicate UPI debit occurred after merchant terminal timed out.,CONFIRMED_FRAUD,2026-12-01T14:59:00
+DSP-0118,TXN-002924,ACC-00341,CUST-0226,Customer claims phishing link compromised OTP; requesting immediate chargeback.,PENDING,2026-12-01T16:59:00
+DSP-0119,TXN-002494,ACC-00678,CUST-0453,Customer forgot recurring subscription; confirmed legitimate after callback.,FALSE_POSITIVE,2026-12-01T12:16:00
+DSP-0120,TXN-000748,ACC-00624,CUST-0418,Duplicate UPI debit occurred after merchant terminal timed out.,PENDING,2026-12-01T16:02:00
